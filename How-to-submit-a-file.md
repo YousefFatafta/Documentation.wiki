@@ -5,6 +5,7 @@ _In this section we are going to explain to you in steps how to submit a file in
 
 ### Table of contents
 * [How to login?](#Steps)
+* [Where is the dashboard?](#Steps-2)
 
 ## Steps
 1. Login to your account
