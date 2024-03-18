@@ -20,6 +20,8 @@ Press on the 3 lines on the top left corner
 6. Press on the file icon
 ![](https://github.com/YousefFatafta/Documentation/blob/main/sixth2.png)
 
+7. Press on choose file
+![](https://github.com/YousefFatafta/Documentation/blob/main/seventh.png)
 
-
-
+8. Choose a file
+![](https://github.com/YousefFatafta/Documentation/blob/main/8th.png)
