@@ -13,8 +13,8 @@ _In this section we are going to explain to you in steps how to submit a file in
 
 2. Open the dashboard
 
-![](https://github.com/YousefFatafta/Documentation/blob/main/second.png)
 Press on the 3 lines on the top left corner
+![](https://github.com/YousefFatafta/Documentation/blob/main/second.png)
 
 3. Choose the course that you want
 ![](https://github.com/YousefFatafta/Documentation/blob/main/third.png)
