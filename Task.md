@@ -2,6 +2,11 @@
 
 
 # How to submit a file in edugate
+_In this section we are going to explain to you in steps how to submit a file in the edugate_
+
+***
+
+## Steps
 1. Login to your account
 
 ![](https://github.com/YousefFatafta/Documentation/blob/main/login.png)
@@ -34,3 +39,7 @@ Press on the 3 lines on the top left corner
 
 10. Press on Save changes 
 ![](https://github.com/YousefFatafta/Documentation/blob/main/10th.png)
+
+***
+## Summary
+* In summary, if you followed these steps and you applied them correctly, yo will manage to submit the file that you want
