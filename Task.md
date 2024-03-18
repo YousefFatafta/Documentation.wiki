@@ -1,4 +1,4 @@
-# How to submit a file in edugate
+#How to submit a file in edugate
 1. Login to your account
 
 ![](https://github.com/YousefFatafta/Documentation/blob/main/login.png)
