@@ -2,7 +2,7 @@
 _In this section we are going to explain to you in steps how to submit a file in edugate_
 
 ***
-# perquisite
+# Perquisite
 
 To submit a file in Edugate, you need to have an account and to be logged in. Once you are logged in, go to the dashboard, select the course that you want, choose the specific task you want to submit the file for, click on "add submission”, then find the file that you want to submit, and finally press on “Save changes”.
 
