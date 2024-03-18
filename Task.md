@@ -25,3 +25,9 @@ Press on the 3 lines on the top left corner
 
 8. Choose a file
 ![](https://github.com/YousefFatafta/Documentation/blob/main/8th.png)
+
+9. Press on the Upload this file button
+![](https://github.com/YousefFatafta/Documentation/blob/main/9th.png)
+
+10. Press on Save changes 
+![](https://github.com/YousefFatafta/Documentation/blob/main/10th.png)
