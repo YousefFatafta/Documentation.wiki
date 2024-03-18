@@ -1,6 +1,3 @@
-> 
-
-
 # How to submit a file in edugate
 _In this section we are going to explain to you in steps how to submit a file in edugate_
 
