@@ -1,4 +1,4 @@
-
+> 
 
 
 # How to submit a file in edugate
@@ -15,7 +15,7 @@ _In this section we are going to explain to you in steps how to submit a file in
 ![](https://github.com/YousefFatafta/Documentation/blob/main/second.png)
 
 3. Choose the course that you want
-![](https://github.com/YousefFatafta/Documentation/blob/main/third.png)
+* ![](https://github.com/YousefFatafta/Documentation/blob/main/third.png)
 
 4. Press on the task that you want to submit
 ![](https://github.com/YousefFatafta/Documentation/blob/main/fourth.png)
